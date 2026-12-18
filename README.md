@@ -1,16 +1,29 @@
-## Hi there 👋
+# Good morning, I'm ScarletCapsule67
 
-<!--
-**ScarletCapsule67/ScarletCapsule67** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full-stack developer · Haskell
 
-Here are some ideas to get you started:
+> Hello world. Systems programmer, HTML & CSS enjoyer. Enjoys cats. Native Hebrew, conversational Finnish. 🍵
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Quick intro
+
+- 📍 Based in Delhi, India
+- 🌱 Learning Lithuanian and Arabic
+- 🗣️ Speaks Swedish
+- ⚡ Fun fact: I have rewritten this README more than once.
+
+### What I'm up to
+
+- 🔨 Building a parser for an obscure format
+- 📚 Learning OCaml and Rust
+
+### Tech I use
+
+`TypeScript & React` · `Bash` · `Perl` · `Kotlin & Android` · `Rust` · `C++ & Python`
+
+### Off-screen
+
+Loves piano. Collecting hobbies faster than time.
+
+---
+
+_The best way to predict the future is to invent it. — Alan Kay_
